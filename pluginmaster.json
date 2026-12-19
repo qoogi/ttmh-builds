@@ -13,10 +13,10 @@
                      "job",
                      "gauge"
                  ],
-        "AssemblyVersion":  "1.0.9.0",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.9.0.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.9.0.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.9.0.zip",
-        "LastUpdate":  1797550937
+        "AssemblyVersion":  "1.0.10.0",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.10.0.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.10.0.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.10.0.zip",
+        "LastUpdate":  1797645836
     }
 ]
