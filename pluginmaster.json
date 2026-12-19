@@ -1,22 +1,22 @@
 [
     {
-        "Author":  "mikoto",
-        "Name":  "TrueMMO HUD",
-        "InternalName":  "TrueMMOHUD",
-        "Punchline":  "Crisp 4K vector job gauges, vitals, target ring, cursor and action wheel.",
-        "Description":  "Replaces bulky vanilla job gauges with razor-sharp HUDs designed per job (Viper, Red Mage, Machinist \u0026 more), plus vitals, a target ring, a cursor, an action wheel and a loot log. Installs its companion Penumbra mods automatically. Type /tmh to configure or preview.",
-        "ApplicableVersion":  "any",
-        "DalamudApiLevel":  15,
-        "Tags":  [
-                     "ui",
-                     "hud",
-                     "job",
-                     "gauge"
-                 ],
-        "AssemblyVersion":  "1.0.10.0",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.10.0.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.10.0.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.10.0.zip",
-        "LastUpdate":  1797645836
+        "Author": "mikoto",
+        "Name": "TrueMMO HUD",
+        "InternalName": "TrueMMOHUD",
+        "Punchline": "Crisp 4K vector job gauges, vitals, target ring, cursor and action wheel.",
+        "Description": "Replaces bulky vanilla job gauges with razor-sharp HUDs designed per job (Viper, Red Mage, Machinist & more), plus vitals, a target ring, a cursor, an action wheel and a loot log. Installs its companion Penumbra mods automatically. Type /tmh to configure or preview.",
+        "ApplicableVersion": "any",
+        "DalamudApiLevel": 15,
+        "Tags": [
+            "ui",
+            "hud",
+            "job",
+            "gauge"
+        ],
+        "AssemblyVersion": "1.0.11.0",
+        "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.11.0.zip",
+        "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.11.0.zip",
+        "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/TrueMMOHUD-1.0.11.0.zip",
+        "LastUpdate": 1797646732
     }
 ]
