@@ -25,7 +25,7 @@
     "Name": "TrueMMO Hotbar",
     "InternalName": "TrueMMOHotbar",
     "Punchline": "Automatic job hotbars and a visual key editor for TrueMMO HUD.",
-    "Description": "Requires TrueMMO HUD 1.0.17.0 or later. Automatically backs up and fills empty slots on separate PvE bars 1-3 for the equipped job. /tmhb fill pauses or restores these additions. Global keys stay unchanged during auto-fill. /tmhb keys opens optional presets. The separate Viper preset can change global keys after confirmation.",
+    "Description": "Requires TrueMMO HUD 1.0.17.0 or later. Choose your own keys or review TrueMMO shared bindings on first login. Use /tmhb setup to switch or restore. Applying shared keys affects every job on this character. Auto-fill backs up and fills empty PvE slots on separate bars 1-3. Use /tmhb fill to pause or restore auto-fill and /tmhb keys for job presets.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -33,11 +33,11 @@
       "hud",
       "hotbar"
     ],
-    "AssemblyVersion": "0.3.0.0",
-    "LastUpdate": 1798040041,
-    "Changelog": "Auto-fill is ON by default for enabled jobs. Empty PvE slots on bars 1-3 are backed up and filled after job changes, level-ups and quests. Use /tmhb fill to pause or restore per job. Auto-fill never edits global bindings.",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.3.0.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.3.0.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.3.0.0.zip"
+    "AssemblyVersion": "0.4.0.0",
+    "LastUpdate": 1798040646,
+    "Changelog": "First login per character: keep your keys or review 33 recommended shared bindings. Check conflicts, movement changes and shortcuts that will be removed before confirming. Use /tmhb setup to reopen or restore the verified backup. No actions are moved by shared key setup.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.4.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.4.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.4.0.0.zip"
   }
 ]
