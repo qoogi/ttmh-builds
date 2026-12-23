@@ -1,0 +1,43 @@
+[
+  {
+    "Author": "mikoto",
+    "Name": "TrueMMO HUD",
+    "InternalName": "TrueMMOHUD",
+    "Punchline": "Crisp 4K vector job gauges, vitals, target ring, cursor and action wheel.",
+    "Description": "Replaces bulky vanilla job gauges with razor-sharp HUDs designed per job (Viper, Red Mage, Machinist & more), plus vitals, a target ring, a cursor, an action wheel and a loot log. Installs its companion Penumbra mods automatically. Type /tmh to configure or preview.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "ui",
+      "hud",
+      "job",
+      "gauge"
+    ],
+    "AssemblyVersion": "1.0.17.0",
+    "LastUpdate": 1798038282,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.17.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.17.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.17.0.zip",
+    "Changelog": "Companion rendering for TrueMMO Hotbar 0.2.0.0. Install both plugins for job hotbars."
+  },
+  {
+    "Author": "mikoto",
+    "Name": "TrueMMO Hotbar",
+    "InternalName": "TrueMMOHotbar",
+    "Punchline": "Automatic job hotbars and a visual key editor for TrueMMO HUD.",
+    "Description": "Install TrueMMO HUD 1.0.17.0 first. Show separate PvE bars 1-3. Open /tmhb for designs or /tmhb keys for presets. BRD and RPR move job slots. VPR can change global keys after confirmation. Restore applied presets before uninstalling.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "ui",
+      "hud",
+      "hotbar"
+    ],
+    "AssemblyVersion": "0.2.0.0",
+    "LastUpdate": 1798038284,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.2.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.2.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.2.0.0.zip",
+    "Changelog": "Automatic designs for new profiles. /tmhb keys opens presets or manual setup. Review Viper global keys before applying."
+  }
+]
