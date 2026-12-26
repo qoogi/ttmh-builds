@@ -1,0 +1,21 @@
+[
+    {
+        "Author":  "mikoto",
+        "Name":  "Mavka Lumen",
+        "InternalName":  "MavkaLumen",
+        "Punchline":  "Sunlight that bounces, real shade, and a picture that keeps its highlights.",
+        "Description":  "Changes how the world is lit, inside the game\u0027s own rendering: warm sun with soft shadows and shafts, light bouncing off sunlit ground, lamps with halos at night, light of glowing weapons, mounts and magic, rain with puddles, snow that piles up and keeps footprints, water with real reflections. Visual only, on your screen. Type /mavkalumen for settings and before/after comparison.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "Tags":  [
+                     "graphics",
+                     "lighting",
+                     "visual"
+                 ],
+        "AssemblyVersion":  "0.9.1.0",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.1.0.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.1.0.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.1.0.zip",
+        "LastUpdate":  1798322550
+    }
+]
