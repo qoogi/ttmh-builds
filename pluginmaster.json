@@ -12,10 +12,10 @@
                      "lighting",
                      "visual"
                  ],
-        "AssemblyVersion":  "0.9.2.0",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.2.0.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.2.0.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.2.0.zip",
-        "LastUpdate":  1798323256
+        "AssemblyVersion":  "0.9.3.0",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.3.0.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.3.0.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.3.0.zip",
+        "LastUpdate":  1798323622
     }
 ]
