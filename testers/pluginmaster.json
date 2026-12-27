@@ -13,12 +13,12 @@
       "job",
       "gauge"
     ],
-    "AssemblyVersion": "1.0.17.0",
-    "LastUpdate": 1798038282,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.17.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.17.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.17.0.zip",
-    "Changelog": "Companion rendering for TrueMMO Hotbar 0.2.0.0. Install both plugins for job hotbars."
+    "AssemblyVersion": "1.0.18.0",
+    "LastUpdate": 1798405557,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.18.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.18.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.18.0.zip",
+    "Changelog": "New Ribbon Market Board, retainer windows and item tooltips. Improved inventory transfers, Fast Swap and map positioning. Smoother party, target and cast bars. Fixed overlapping gear tooltip lines and the missing cast preview. Try Party Preview for 4 or 8 players in /tmh."
   },
   {
     "Author": "mikoto",
