@@ -13,12 +13,12 @@
       "job",
       "gauge"
     ],
-    "AssemblyVersion": "1.0.18.0",
-    "LastUpdate": 1798405557,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.18.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.18.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.18.0.zip",
-    "Changelog": "New Ribbon Market Board, retainer windows and item tooltips. Improved inventory transfers, Fast Swap and map positioning. Smoother party, target and cast bars. Fixed overlapping gear tooltip lines and the missing cast preview. Try Party Preview for 4 or 8 players in /tmh."
+    "AssemblyVersion": "1.0.19.0",
+    "LastUpdate": 1798495707,
+    "Changelog": "Duty Finder and Raid Finder have a new look, with a compact Quick Queue and a second frame style. Their settings, sorting and loot rules match it. Nameplates have a ribbon HP bar and optional job icons. Item search in your own storage opens as a readable ledger, with a compact Quick Find. Try On has a new frame, quick compare and a dye palette for both dye channels. Status effects under the HP bar can be moved on their own. The ribbon map pack grew from 15 to 50 maps. The HUD takes less processor time in busy places. Each new look can be switched off in /tmh.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.19.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.19.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHUD-1.0.19.0.zip"
   },
   {
     "Author": "mikoto",
@@ -39,5 +39,20 @@
     "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.4.0.0.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.4.0.0.zip",
     "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/TrueMMOHotbar-0.4.0.0.zip"
+  },
+  {
+    "Author": "mikoto",
+    "Name": "Mavka Stride",
+    "InternalName": "MavkaStride",
+    "Punchline": "A faster walk over the game's drawing buffers.",
+    "Description": "Each frame the game asks tens of thousands of buffers, one by one, whether they have work. This plugin fetches the next ones into the processor's memory ahead of time. Same buffers, same order, same picture. In Limsa Lominsa it gave about 5 frames a second on a Ryzen 5 5600; it helps only where the processor is the limit. Starts switched off: type /stride on once. /stride bench compares off and on for 36 seconds. It changes 18 bytes of the game's code in memory, no files, and puts them back when switched off. After a game update it does nothing if it does not know the new code.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "0.1.0.0",
+    "LastUpdate": 1798495707,
+    "Changelog": "First version. Type /stride on once to switch it on, /stride bench to compare off and on while standing still.",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/MavkaStride-0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/MavkaStride-0.1.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/qoogi/ttmh-builds/main/testers/MavkaStride-0.1.0.0.zip"
   }
 ]
