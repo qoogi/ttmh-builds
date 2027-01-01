@@ -4,7 +4,7 @@
         "Name":  "Mavka Lumen",
         "InternalName":  "MavkaLumen",
         "Punchline":  "Sunlight that bounces, real shade, and a picture that keeps its highlights.",
-        "Description":  "Changes how the world is lit, inside the game\u0027s own rendering: warm sun with soft shadows and shafts, light bouncing off sunlit ground, lamps with halos at night, light of glowing weapons, mounts and magic, rain with puddles, snowflakes that drift in the wind, snow that piles up and keeps footprints, water with real reflections, clouds with a body, starry nights, moonlight, sand with tracks. Visual only, on your screen. Type /mavkalumen for settings and before/after comparison.",
+        "Description":  "Changes how the world is lit, inside the game\u0027s own rendering: warm sun with soft shadows and shafts, light bouncing off sunlit ground, lamps with halos at night, light of glowing weapons, mounts and magic, rain with puddles, snowflakes that drift in the wind, snow that piles up and keeps footprints, water with real reflections, clouds with a body, a day sky of its own, storms seen from afar, northern lights, starry nights, moonlight, leaves on the wind, sand with tracks. Visual only, on your screen. Type /mavkalumen for settings and before/after comparison.",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
         "Tags":  [
@@ -12,10 +12,10 @@
                      "lighting",
                      "visual"
                  ],
-        "AssemblyVersion":  "0.9.18.0",
-        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.18.0.zip",
-        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.18.0.zip",
-        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.18.0.zip",
-        "LastUpdate":  1798498510
+        "AssemblyVersion":  "0.9.19.0",
+        "DownloadLinkInstall":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.19.0.zip",
+        "DownloadLinkUpdate":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.19.0.zip",
+        "DownloadLinkTesting":  "https://raw.githubusercontent.com/qoogi/ttmh-builds/lumen/MavkaLumen-0.9.19.0.zip",
+        "LastUpdate":  1798825000
     }
 ]
